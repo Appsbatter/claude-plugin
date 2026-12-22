@@ -1,0 +1,9 @@
+{
+  "name": "appsbatter",
+  "version": "0.1.0",
+  "description": "Your own private app store for AI-made apps: deploy to Apps Batter, install on your home screen, see errors, fix, roll back, and share when you want, from Claude Code.",
+  "author": { "name": "Apps Batter", "url": "https://appsbatter.com" },
+  "homepage": "https://appsbatter.com",
+  "license": "MIT",
+  "keywords": ["hosting", "deploy", "private", "personal", "app-store", "mcp"]
+}
